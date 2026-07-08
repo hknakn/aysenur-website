@@ -9,7 +9,7 @@ const education: Education[] = [
   {
     school: "İstanbul Medipol Üniversitesi",
     program: "Halkla İlişkiler ve Tanıtım (Önlisans)",
-    status: "Devam Ediyor",
+    status: "Mezun · 2026",
     highlights: [
       "Pazarlama ve müşteri ilişkileri alanına odaklanıyorum.",
       "Kurumsal müşteri yönetimi, kurumsal iletişim ve AVM pazarlama süreçlerini uygulamalı olarak öğrendim.",
@@ -20,7 +20,7 @@ const education: Education[] = [
   {
     school: "İstanbul Üniversitesi",
     program: "Uzaktan E-Ticaret ve Pazarlama (Önlisans)",
-    status: "Devam Ediyor",
+    status: "Mezun · 2026",
     highlights: [
       "Sosyal medya ve dijital iletişim araçlarıyla kampanya ve içerik deneyimi kazandım.",
       "Dijital pazarlama ve satış süreçleri hakkında teorik bilgi öğreniyorum.",
