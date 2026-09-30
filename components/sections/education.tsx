@@ -8,6 +8,14 @@ interface Education {
 const education: Education[] = [
   {
     school: "İstanbul Medipol Üniversitesi",
+    program: "Halkla İlişkiler ve Reklamcılık (Lisans)",
+    status: "Devam ediyor",
+    highlights: [
+      "Önlisans eğitimimin ardından halkla ilişkiler ve reklamcılık alanında lisans eğitimime devam ediyorum.",
+    ],
+  },
+  {
+    school: "İstanbul Medipol Üniversitesi",
     program: "Halkla İlişkiler ve Tanıtım (Önlisans)",
     status: "Mezun · 2026",
     highlights: [
